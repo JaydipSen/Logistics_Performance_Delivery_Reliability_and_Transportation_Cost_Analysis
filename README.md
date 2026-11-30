@@ -1,0 +1,2 @@
+# Logistics_Performance_Delivery_Reliability_and_Transportation_Cost_Analysis
+A Streamlit-based logistics analytics dashboard that generates synthetic shipment data and visualizes on-time delivery, delay drivers, transportation costs, vehicle utilization, carrier and regional performance, route-level risks, scenario analysis, and AI-assisted improvement recommendations.  Copy repository description
